@@ -1,0 +1,10 @@
+.venv
+__pycache__
+debug_output
+images
+*.jpg
+*.jpeg
+*.png
+test.py
+chinim.py
+results_*.txt
